@@ -1,0 +1,22 @@
+name: replicate_viral_script_then_polish
+title: Replicate a proven script, then polish it
+description: Copy a proven script verbatim from its source, break it beat by beat, then polish only tone and numbers before you write your own version.
+category: Creation
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - user a10d6886
+  - assistant dfee7cd9
+  - 0c1f5f73
+  - 981a19aa
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Within 14 days, every replicated script records its verbatim source copy and its beat breakdown before polishing, keeps the verified hook and beat order, and passes the copy gate with no invented numbers
+    window_days: 14
+  needs_review: false
+  rationale: The user ordered copy the source then polish it (user a10d6886), the method now lives only in a line-local rule file (981a19aa), and the third replication of the 熊猫教练 script passed the GM gate (0c1f5f73). Skill search found no skill covering verbatim replication, since shuorenhua covers only polishing language, so this new skill makes the demonstrated method discoverable.
+  review_after: 2026-12-12T09:45:07.793378+00:00
+  reviewed_at: 2026-11-28T09:45:07.793378+00:00
+  run_id: sirun_fe6b94b0ef7d443db551a27fc993fa23
